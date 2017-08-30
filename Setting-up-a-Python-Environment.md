@@ -11,7 +11,7 @@ I will briefly go over some important settings in Atom's preferences panel.
 
 Preferences>Editor>
 
-This is just a personal preference, but the default font (monaco or menlo), I have found to be annoying to read over longer sessions especially in complex documents. I once saw someone suggest roboto mono so I tried it and haven't switched since.
+This is just a personal preference, but the default font (Menlo), I have found to be annoying to read over longer sessions especially in complex documents. I used Source Code Pro for a while until I saw someone suggest Roboto Mono and haven't switched since.
 
 ### Packages
 Packages are one of my favorite features in Atom. They can be simple ui tweaks or powerful plugins that make your life much, much easier.
