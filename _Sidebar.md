@@ -1,5 +1,5 @@
-+ [### Home](https://github.com/<TypeClub>/<opentypefea>/wiki)
-+ [### Setting up a Python Environment](https://github.com/TypeClub/opentypefea/wiki/Setting-up-a-Python-Environment)
++ [###Home](https://github.com/<TypeClub>/<opentypefea>/wiki)
++ [###Setting up a Python Environment](https://github.com/TypeClub/opentypefea/wiki/Setting-up-a-Python-Environment)
     + [Step 1 | Editor](https://github.com/<TypeClub>/<opentypefea>/wiki/)
     + [Step 2 | x](https://github.com/<TypeClub>/<opentypefea>/wiki/)
     + [Step 3 | x](x)
