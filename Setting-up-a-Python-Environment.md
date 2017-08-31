@@ -33,7 +33,7 @@ Under the `Packages` tab, do a search for `tree-view`. Open the tree view settin
 `minimap-highlight-selected` by atom-minimap  
 `pigments` by abe33  
 If you don't like autocomplete disable `autocomplete-plus`  
-Unrelated to what we will be doing, `atom-jade` by merrihew adds [Jade](https://www.npmjs.com/package/jade) language support, an alternate way to write HTML and it's badass especially when paired with [SASS](http://sass-lang.com/)–an alternative to writing CSS. I can't recommend these enough.
+Unrelated to what we will be doing, `atom-jade` by merrihew adds [Jade](https://www.npmjs.com/package/jade) language support, a badass alternate way to write HTML especially when paired with [SASS](http://sass-lang.com/)–an alternative to writing CSS. I can't recommend these enough.
 
 **Themes**  
 Themes in atom are split into the ui themes and syntax highlighting themes. Theres a ton of good ones out there. This is how I configured my Atom to be easy on the eyes with no bright colors:
@@ -50,20 +50,6 @@ Syntax Theme:
 `Brightness: Dark`  
 `Contrast: Soft`  
 `Variant: Default`
-
-
-scroll past end, font, show indent guide
-This is just a personal preference, but the default font (Menlo), I have found to be annoying to read over longer sessions especially in complex documents. I used Source Code Pro for a while until I saw someone suggest Roboto Mono and haven't switched since.
-
-
-Some essentials to install are:
-
-•file-icons
-•minimap
-•minimap-highlight-selected
-•pigments
-
-
 
 
 Some Python packages require a package manager called Pip Installs Packages (pip).
