@@ -32,7 +32,8 @@ Under the `Packages` tab, do a search for `tree-view`. Open the tree view settin
 `minimap` by atom-minimap  
 `minimap-highlight-selected` by atom-minimap  
 `pigments` by abe33  
-If you don't like autocomplete disable `autocomplete-plus`
+If you don't like autocomplete disable `autocomplete-plus`  
+Unrelated to what we will be doing, `atom-jade` by merrihew adds [Jade](https://www.npmjs.com/package/jade) language support, an alternate way to write HTML and it's badass especially when paired with [SASS](http://sass-lang.com/)–an alternative to writing CSS. I can't recommend these enough.
 
 **Themes**  
 Themes in atom are split into the ui themes and syntax highlighting themes. Theres a ton of good ones out there. This is how I configured my Atom to be easy on the eyes with no bright colors:
