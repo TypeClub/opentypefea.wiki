@@ -20,7 +20,7 @@ Here are some important settings in Atom's preferences panel you should change.
 **Packages:**  
 Packages are one of my favorite features in Atom. They can be simple ui tweaks or powerful plugins that add new features to make your life much, much easier. You can browse and install new packages under `Preferences>Install` and manage your packages under `Preferences>Packages`.
 
-Under the `Packages` tab, do a search for `tree-view`. Open the tree view settings and turn ON `Hide Ignored Names` and `Hide VCS Ignored Files`.
+Under the `Packages` tab, do a search for `tree-view`. Open the tree view settings and turn on `Hide Ignored Names` and `Hide VCS Ignored Files`.
 
 **Recommended Editor Settings**  
 `Font Family:` For me, I have found the default font (`Menlo`), to be annoying to read over longer sessions especially in complex documents. I used `Source Code Pro` for a while until I saw someone suggest `Roboto Mono` and haven't switched since.  
