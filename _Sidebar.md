@@ -1,7 +1,7 @@
 + [**Home**](https://github.com/<TypeClub>/<opentypefea>/wiki)
 + [**Setting up a Python Environment**](https://github.com/TypeClub/opentypefea/wiki/Setting-up-a-Python-Environment)
     + [Step 1 | Editor](https://github.com/<TypeClub>/<opentypefea>/wiki/)
-    + [Step 2 | x](https://github.com/<TypeClub>/<opentypefea>/wiki/)
+    + [Step 2 | Python Dependencies](https://github.com/<TypeClub>/<opentypefea>/wiki/)
     + [Step 3 | x](x)
     + [Step 4 | x](x)
     + [Step 5 | x](x)
