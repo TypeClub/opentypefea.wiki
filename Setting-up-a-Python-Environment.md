@@ -4,7 +4,7 @@ If your coding experience has begun with web development the natural starting po
 
 ![](http://i.imgur.com/9DI3V1f.jpg)
 
-What text editor you use is up to you, and usually comes down to personal preference. [Brackets] (http://brackets.io/) and [Sublime Text] (https://www.sublimetext.com/) are some popular ones that come to mind. If you are unsure of what editor you would like to use, Atom kicks ass. It's extremely versatile and also 100% free and open source. While some of this information is universal across text editors, this wiki will go over Atom specifically. You can get Atom [here](https://atom.io/).
+What text editor you use is up to you, and usually comes down to personal preference. [Brackets](http://brackets.io/) and [Sublime Text](https://www.sublimetext.com/) are some popular ones that come to mind. If you are unsure of what editor you would like to use, Atom kicks ass. It's extremely versatile and also 100% free and open source. While some of this information is universal across text editors, this wiki will go over Atom specifically. You can get Atom [here](https://atom.io/).
 
 ### Let's Make Atom Kick Twice the Ass
 Being open source, Atom can be custom tailored to exactly how you want it.
