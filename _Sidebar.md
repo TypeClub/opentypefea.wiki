@@ -1,6 +1,6 @@
 [Home](https://github.com/<TypeClub>/<opentypefea>/wiki)
 
-1. [Setting up a Python Environment](https://github.com/<TypeClub>/<opentypefea>/wiki/)
+1. [Setting up a Python Environment](https://github.com/<TypeClub>/<opentypefea>/wiki/Setting-up-a-Python-Environment)
 + [OpenType Cookbook](https://github.com/<TypeClub>/<opentypefea>/wiki/)
 
 2.[Google](https://github.com/<TypeClub>/<opentypefea>/wiki)
