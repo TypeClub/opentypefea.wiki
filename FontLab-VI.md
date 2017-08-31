@@ -1,0 +1,1 @@
+You can get the latest public preview build for free [here](https://www.fontlab.com/font-editor/fontlab-vi/).
