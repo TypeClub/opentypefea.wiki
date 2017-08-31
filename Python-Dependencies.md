@@ -1,1 +1,1 @@
-You can check what version of Python you have by navigating to `/System/Library/Frameworks/Python.framework/Versions`
+x
