@@ -1,6 +1,6 @@
 + [**Home**](https://github.com/TypeClub/opentypefea/wiki)
 + [**Setting Up a Python Environment**](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment)
-    + [1 | Editor](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment#text-editor)
+    + [1 | Text Editor](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment#text-editor)
     + [2 | Python](https://github.com/TypeClub/opentypefea/wiki/Python)  
     + [3 | Python Dependencies](https://github.com/TypeClub/opentypefea/wiki/Python-Dependencies)
 + [**Writing Python Code**](https://github.com/TypeClub/opentypefea/wiki/Writing-Python-Code)
