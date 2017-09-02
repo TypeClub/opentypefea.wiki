@@ -1,4 +1,4 @@
-#  Text Editor
+#  1 | Text Editor
 Yes, I am going to take a whole section to shit on Dreamweaver and convert those who still use it to kick its inbred ass to the curb.
 If your coding experience has begun with web development the natural starting point is Dreamweaver. It's already packaged with all the other software you've been using so it seems like a clear choice for most. DW has a number of issues, most relevantly it takes a lot of work to get Python working like it should. I'm here to convince you to switch to a new editor that can do anything you want now or in the future, all in one spot. Personally, I think the largest reason DW gets so much shit is that it feels like it was made by Adobe. Their flagship software is all about visually creating things. Recent iterations of DW attempt to take the code out of coding with all the integration with other Creative Suite software and new ways to visualize your code. The development of DW seems to heavily focus on making coding seem as accessible as possible so maybe more people will try it out, which is great, but some users never leave because other editors seem daunting or unfamiliar. But there are far superior editors out that cost less or are even free. DW is bogged down by so many useless features and runs very poorly and struggles with larger files. After using a well made editor, Dreamweaver will feel just as inbred as Joffrey Baratheon looks and the design view is its golden hair.
 
@@ -51,7 +51,7 @@ Syntax Theme:
 `Contrast: Soft`  
 `Variant: Default`
 
-# Python
+# 2 | Python
 
 The latest version of macOS, Sierra, comes with Python 2.7 preinstalled. The further development of Python 2 has ended and Python 2 will retire in 2020. Enter the current production release, Python 3.
 
@@ -65,7 +65,7 @@ Python 3 is now installed.
 
 NOTE: When running pip commands, use `pip3` to point to Python 3, using just `pip` will point to the system Python and we don't want to mess with that.
 
-# Python Dependencies
+# 3 | Python Dependencies
 
 
 
