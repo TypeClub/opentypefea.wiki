@@ -2,7 +2,7 @@
 + [**Setting Up a Python Environment**](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment)
     + [1 | Text Editor](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment#text-editor)
     + [2 | Python](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment#python)  
-    + [3 | Python Dependencies](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment#python-dependencies)
+    + [3 | Python Dependencies](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment#3--python-dependencies)
 + [**Writing Python Code**](https://github.com/TypeClub/opentypefea/wiki/Writing-Python-Code)
 + [**FontLab VI**](https://github.com/TypeClub/opentypefea/wiki/FontLab-VI)
 + [**Supplementary Materials**](x)
