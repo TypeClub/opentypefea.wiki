@@ -2,4 +2,4 @@ FontLab VI has been in development and has kindly releasing their [public previe
 
 <add guides, documentation, tutorial videos, etc.>
 
-<move to supplementary materials>
+<move to supplementary materials?>
