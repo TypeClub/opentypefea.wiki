@@ -69,6 +69,7 @@ NOTE: When running pip commands, use `pip3` to point to Python 3, using just `pi
 # 3 | Python Extras
 
 `linter-flake8` by AtomLinter  
-Run `pip3 install flake8` in Terminal.  
+This is linter for the Python syntax, it acts like a spellcheck to catch any errors in your code. This is not an autocomplete plugin. Installing the package will only install the flake8 plugin in Atom, you will also need it on your system. To do this, run `pip3 install flake8` in Terminal.
+
 `python-autopep8` by markbaas  
-Run `pip3 install autopep8` in Terminal.
+After installing in Atom, open the settings for this package and turn on 'Format on Save'. This will automatically format your code to conform to the PEP8 style guidelines every time you save your file. Installing the package will only install the autopep8 plugin in Atom, you will also need it on your system. To do this, run `pip3 install autopep8` in Terminal.
