@@ -73,3 +73,5 @@ This is linter for the Python syntax, it acts like a spellcheck to catch any err
 
 `python-autopep8` by markbaas  
 After installing in Atom, open the settings for this package and turn on 'Format on Save'. This will automatically format your code to conform to the PEP8 style guidelines every time you save your file. Installing the package will only install the autopep8 plugin in Atom, you will also need it on your system. To do this, run `pip3 install autopep8` in Terminal.
+
+Using the `pip3 list` command, you can view all your installed packages and their versions.
