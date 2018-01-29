@@ -5,4 +5,4 @@
     + [3 | Python Dependencies](https://github.com/TypeClub/opentypefea/wiki/Setting-Up-a-Python-Environment#3--python-extras)
 + [**Writing Python Code**](https://github.com/TypeClub/opentypefea/wiki/Writing-Python-Code)
 + [**FontLab VI**](https://github.com/TypeClub/opentypefea/wiki/FontLab-VI)
-+ [**Supplementary Materials**](https://github.com/TypeClub/opentypefea/wiki/Supplementary-Materials)
++ [**Links n' Shit**](https://github.com/TypeClub/opentypefea/wiki/Supplementary-Materials)
